@@ -1,0 +1,99 @@
+/* src/components/Dashboard/Dashboard.module.css */
+.dashboard{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:16px;
+}
+
+.card{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:18px;
+  border-radius:12px;
+  box-shadow:var(--shadow);
+  background:var(--card);
+}
+
+.small{ color:var(--muted); font-size:13px; margin:0; }
+.big{ font-size:22px; font-weight:700; margin-top:6px; color:#0f172a; }
+
+.blue{ border-left:4px solid #2563eb; }
+.green{ border-left:4px solid #16a34a; }
+.purple{ border-left:4px solid #7c3aed; }
+.orange{ border-left:4px solid #f97316; }
+
+/* grid below cards */
+.grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px;
+}
+
+/* panel */
+.panel{
+  background:var(--card);
+  padding:18px;
+  border-radius:12px;
+  box-shadow:var(--shadow);
+}
+
+.panel h3{ margin:0 0 12px 0; font-size:16px; }
+
+/* konsultas list */
+.list{ display:flex; flex-direction:column; gap:10px; }
+
+.consulta{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:10px;
+  border-radius:10px;
+  background: #f8fafc;
+}
+
+.left{ display:flex; align-items:center; gap:12px; }
+.avatar{
+  width:40px; height:40px; display:flex; align-items:center; justify-content:center;
+  border-radius:10px; background:#eff6ff;
+}
+.name{ font-weight:600; }
+.sub{ color:var(--muted); font-size:13px; }
+
+/* right area */
+.right{ text-align:right; display:flex; flex-direction:column; align-items:flex-end; gap:6px; }
+.hour{ font-size:13px; color:var(--muted); display:flex; gap:6px; align-items:center; }
+
+.tag{
+  padding:6px 8px;
+  border-radius:999px;
+  font-size:12px;
+  background:#dcfce7;
+  color:#166534;
+}
+
+.tagTele{ background:#f3e8ff; color:#6b21a8; }
+
+/* leitos */
+.leito{ display:flex; align-items:center; justify-content:space-between; padding:10px; border-radius:10px; background:#f8fafc; }
+.badge{ padding:6px 10px; border-radius:999px; font-weight:600; font-size:13px; }
+.badgeRed{ background:#fee2e2; color:#b91c1c; }
+.badgeGreen{ background:#dcfce7; color:#166534; }
+.badgeYellow{ background:#fef3c7; color:#92400e; }
+
+/* responsiveness */
+@media (max-width: 1000px){
+  .cards{ grid-template-columns:repeat(2,1fr); }
+  .grid{ grid-template-columns:1fr; }
+}
+
+@media (max-width: 540px){
+  .cards{ grid-template-columns:repeat(1,1fr); }
+  .card{ padding:14px; }
+}

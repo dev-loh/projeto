@@ -1,0 +1,28 @@
+/* src/App.module.css */
+.app{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+}
+
+.layout{
+  display:flex;
+  gap:var(--gap);
+  align-items:flex-start;
+  width:100%;
+}
+
+/* main area to the right of sidebar */
+.main{
+  flex:1;
+  padding:24px;
+  min-height:calc(100vh - 72px);
+}
+
+/* placeholder box */
+.placeholder{
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:28px;
+  box-shadow:var(--shadow);
+}

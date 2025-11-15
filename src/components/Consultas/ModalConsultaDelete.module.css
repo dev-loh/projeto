@@ -1,0 +1,192 @@
+/* ===========================
+   OVERLAY
+   =========================== */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(8, 15, 30, 0.3);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 9999;
+}
+
+/* ===========================
+   ANIMAÇÃO DE ENTRADA
+   =========================== */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===========================
+   MODAL
+   =========================== */
+.modal {
+  width: 100%;
+  max-width: 480px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.15);
+  padding: 20px;
+  border: 1px solid rgba(37, 99, 235, 0.08);
+  animation: fadeInUp 0.25s ease;
+}
+
+/* ===========================
+   HEADER
+   =========================== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.iconWrap {
+  width: 46px;
+  height: 46px;
+  background: linear-gradient(90deg, #fef2f2, #fff);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(220, 38, 38, 0.15);
+  color: #dc2626;
+}
+
+.title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e3a8a;
+}
+
+.subtitle {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: #64748b;
+}
+
+/* Botão fechar */
+.close {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.close:hover {
+  background: #f1f5f9;
+}
+
+/* ===========================
+   BODY
+   =========================== */
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.text {
+  color: #1e293b;
+  font-size: 14px;
+}
+
+.infoBox {
+  background: #f9fafb;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.infoBox p {
+  margin: 2px 0;
+  font-size: 14px;
+  color: #1e3a8a;
+}
+
+/* ===========================
+   FOOTER
+   =========================== */
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 12px;
+}
+
+.btnCancel {
+  background: #f1f5f9;
+  color: #334155;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btnCancel:hover {
+  background: #e2e8f0;
+}
+
+.btnDelete {
+  background: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btnDelete:hover {
+  background: #b91c1c;
+}
+
+/* ===========================
+   RESPONSIVIDADE
+   =========================== */
+@media (max-width: 480px) {
+  .modal {
+    padding: 16px;
+  }
+
+  .title {
+    font-size: 16px;
+  }
+
+  .text {
+    font-size: 13px;
+  }
+
+  .footer {
+    flex-direction: column;
+  }
+
+  .btnCancel,
+  .btnDelete {
+    width: 100%;
+  }
+}

@@ -1,0 +1,478 @@
+/* ===========================
+   CONTAINER PRINCIPAL
+   =========================== */
+.container {
+  padding: 20px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* ===========================
+   CABEÇALHO
+   =========================== */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.icon {
+  color: #1d4ed8;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1e3a8a;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* ===========================
+   BOTÃO NOVO
+   =========================== */
+.btnNovo {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btnNovo:hover {
+  background: #1d4ed8;
+}
+
+/* ===========================
+   FILTROS E BUSCA
+   =========================== */
+.filtros {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.campoBusca {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #f3f4f6;
+  padding: 10px 12px;
+  border-radius: 10px;
+}
+
+.campoBusca input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-size: 14px;
+}
+
+.campoSelect {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #f3f4f6;
+  padding: 10px 12px;
+  border-radius: 10px;
+}
+
+.campoSelect select {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+}
+
+/* ===========================
+   TABELA (DESKTOP)
+   =========================== */
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.tabela thead {
+  background: #1d4ed8;
+  color: white;
+}
+
+.tabela th {
+  padding: 12px 14px;
+  text-align: left;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.tabela td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 14px;
+  color: #374151;
+}
+
+.tabela tr:hover td {
+  background: #f1f5fb;
+}
+
+/* ===========================
+   AÇÕES
+   =========================== */
+.acoes {
+  display: flex;
+  gap: 10px;
+  color: #1e40af;
+  cursor: pointer;
+}
+
+.acoes svg:hover {
+  color: #1d4ed8;
+}
+
+/* ===========================
+   STATUS (badges coloridos)
+   =========================== */
+.status {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+}
+
+/* Status específicos */
+.statusAberto {
+  background: #2563eb;
+}
+
+.statusEmandamento {
+  background: #f59e0b;
+}
+
+.statusFinalizado {
+  background: #16a34a;
+}
+
+/* ===========================
+   LISTA DE CARDS (MOBILE)
+   =========================== */
+.listaCards {
+  display: none;
+}
+
+/* ===========================
+   CARD (MOBILE)
+   =========================== */
+.card {
+  background: white;
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #1e3a8a;
+}
+
+.card p {
+  margin: 2px 0;
+  font-size: 14px;
+}
+
+/* Ações nos cards */
+.cardAcoes {
+  display: flex;
+  gap: 14px;
+  color: #1d4ed8;
+}
+
+.cardAcoes svg:hover {
+  color: #1e40af;
+}
+
+/* ===========================
+   RESPONSIVIDADE
+   =========================== */
+@media (max-width: 820px) {
+  .tabela {
+    display: none;
+  }
+
+  .listaCards {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 16px;
+  }
+
+  .filtros {
+    flex-direction: column;
+  }
+}
+
+/* ===============================
+   OVERLAY (fundo escurecido)
+   =============================== */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn .2s ease;
+  z-index: 2000;
+}
+
+/* ===============================
+   MODAL PADRÃO (Novo / Editar / Visualizar)
+   =============================== */
+.modal {
+  background: #fff;
+  width: 520px;
+  max-height: 80vh;
+  padding: 28px;
+  border-radius: 16px;
+  animation: slideUp .25s ease;
+  overflow-y: auto;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.modal h3 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 12px;
+}
+
+/* Remove barra de scroll feia */
+.modal::-webkit-scrollbar {
+  width: 6px;
+}
+
+.modal::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+/* ===============================
+   FORMULÁRIO DO MODAL
+   =============================== */
+.modalForm {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.modalForm label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.modalForm input,
+.modalForm select,
+.modalForm textarea {
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  transition: .2s;
+  background: #f8fafc;
+}
+
+.modalForm input:focus,
+.modalForm select:focus,
+.modalForm textarea:focus {
+  border-color: #2563eb;
+  background: white;
+}
+
+.modalForm textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+/* Textareas bloqueadas (visualização) */
+.modalForm textarea:disabled {
+  background: #f1f5f9;
+  color: #334155;
+  border-color: #e2e8f0;
+}
+
+/* ===============================
+   AÇÕES DO MODAL (botões)
+   =============================== */
+.modalActions {
+  margin-top: 18px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.btnCancelar {
+  padding: 9px 16px;
+  background: #e5e7eb;
+  color: #374151;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.btnCancelar:hover {
+  background: #d1d5db;
+}
+
+.btnSalvar {
+  padding: 10px 18px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.btnSalvar:hover {
+  background: #1d4ed8;
+}
+
+.btnExcluir {
+  padding: 10px 18px;
+  background: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.btnExcluir:hover {
+  background: #b91c1c;
+}
+
+/* ===============================
+   MODAL DE CONFIRMAÇÃO (Excluir)
+   =============================== */
+.modalConfirm {
+  background: #fff;
+  width: 380px;
+  padding: 26px;
+  border-radius: 16px;
+  animation: slideUp .25s ease;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.modalConfirm h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #b91c1c;
+}
+
+.modalConfirm p {
+  font-size: 15px;
+  line-height: 22px;
+  color: #111827;
+  margin-top: 10px;
+}
+
+/* ===============================
+   HISTÓRICO
+   =============================== */
+.historicoLista {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 10px;
+}
+
+.historicoItem {
+  background: #f8fafc;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+}
+
+.historicoItem p {
+  margin: 3px 0;
+  font-size: 14px;
+}
+
+.historicoItem hr {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin-top: 8px;
+}
+
+/* ===============================
+   ANIMAÇÕES
+   =============================== */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(25px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ===============================
+   RESPONSIVIDADE
+   =============================== */
+@media (max-width: 520px) {
+  .modal {
+    width: 88%;
+    padding: 22px;
+  }
+
+  .modalConfirm {
+    width: 85%;
+  }
+}

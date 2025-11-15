@@ -1,0 +1,169 @@
+/* Wellness Tech palette & layout */
+.wrap{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+/* Hero / header */
+.hero{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:18px;
+  border-radius:14px;
+  background:linear-gradient(180deg, rgba(124,58,237,0.08), rgba(37,99,235,0.04));
+  box-shadow:0 8px 24px rgba(37,99,235,0.06);
+}
+
+.heroText h2{ margin:0; font-size:20px; font-weight:700; }
+.heroText p{ margin:6px 0 0 0; color:var(--muted); }
+
+.heroIcon{
+  width:72px;
+  height:72px;
+  border-radius:14px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:linear-gradient(180deg,#f8fafc,#ffffff);
+  box-shadow:0 12px 30px rgba(124,58,237,0.06);
+  position:relative;
+}
+
+/* subtle pulse behind icon for warmth/tech feel */
+.pulse{
+  position:absolute;
+  width:86px;
+  height:86px;
+  border-radius:999px;
+  background:radial-gradient(circle at center, rgba(124,58,237,0.08), transparent 40%);
+  z-index:-1;
+  transform:scale(0.98);
+}
+
+/* two-column layout */
+.columns{
+  display:grid;
+  grid-template-columns:1fr 320px;
+  gap:18px;
+}
+
+/* left column (wait list) */
+.col{ display:flex; flex-direction:column; gap:12px; }
+.waitList{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+.waitCard{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:12px;
+  border-radius:12px;
+  background:linear-gradient(180deg,#ffffff,#f8fbff);
+  box-shadow:0 8px 20px rgba(15,23,42,0.04);
+  border:1px solid rgba(37,99,235,0.04);
+}
+
+.info{ display:flex; gap:12px; align-items:center; }
+.avatar{
+  width:52px;
+  height:52px;
+  border-radius:12px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:linear-gradient(90deg,#e6f0ff,#f6f0ff);
+}
+
+.patientName{ font-weight:700; }
+.sub{ color:var(--muted); font-size:13px; }
+
+/* meta area with action */
+.meta{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-end;
+  gap:8px;
+  min-width:170px;
+}
+
+.time{ color:var(--muted); font-size:13px; display:flex; align-items:center; gap:6px; }
+.type{
+  background:linear-gradient(90deg,#fff7ed,#fff1f0);
+  color:#7c3aed;
+  padding:6px 10px;
+  border-radius:999px;
+  font-weight:700;
+  font-size:13px;
+}
+
+.startBtn{
+  border:0;
+  padding:8px 12px;
+  border-radius:10px;
+  background:linear-gradient(90deg,#7c3aed,#2563eb);
+  color:#fff;
+  font-weight:700;
+  cursor:pointer;
+  box-shadow:0 10px 22px rgba(37,99,235,0.08);
+}
+
+/* right aside */
+.colSide{
+  background:#fff;
+  border-radius:12px;
+  padding:14px;
+  box-shadow:0 8px 20px rgba(15,23,42,0.04);
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+.resources{
+  list-style:none;
+  padding:0;
+  margin:0;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.resources li{
+  display:flex;
+  gap:10px;
+  align-items:center;
+  color:#0f172a;
+  font-weight:600;
+}
+
+/* compliance box */
+.compliance{
+  background:linear-gradient(180deg,#f8fafc,#ffffff);
+  padding:10px;
+  border-radius:10px;
+  border:1px solid rgba(15,23,42,0.03);
+  font-size:14px;
+}
+
+.muted{ color:var(--muted); font-size:13px; }
+
+/* responsiveness */
+@media (max-width: 1000px){
+  .columns{ grid-template-columns:1fr; }
+  .colSide{ order:2; }
+  .col{ order:1; }
+}
+
+@media (max-width: 540px){
+  .hero{ padding:12px; gap:8px; }
+  .heroIcon{ width:56px; height:56px; }
+  .waitCard{ padding:10px; gap:8px; }
+  .avatar{ width:44px; height:44px; }
+  .meta{ min-width:140px; }
+}
